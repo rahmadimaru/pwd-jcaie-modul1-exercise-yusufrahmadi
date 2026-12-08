@@ -29,3 +29,6 @@ expenses = [
 ]
 
 # Write your solution below
+
+for number, expense in enumerate(expenses, start=1):
+    print(f"{number:<3} {expense['category']:<25} {expense['amount']:<10}")
