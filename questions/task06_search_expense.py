@@ -39,3 +39,14 @@ expenses = [
 ]
 
 # Write your solution below
+
+search_category = input("Enter a category: ")
+found = False
+
+for expense in expenses:
+    if expense["category"].lower() == search_category.lower():
+        print(f"{expense['category']} : Rp{expense['amount']}")
+        found = True
+
+if not found:
+    print("Expense not found.")
