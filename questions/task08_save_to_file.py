@@ -35,3 +35,9 @@ expenses = [
 ]
 
 # Write your solution below
+
+with open("data/expenses.txt", "w", encoding="utf-8") as file:
+    for expense in expenses:
+        file.write(f"{expense['category']},{expense['amount']}\n")
+
+print("Expenses successfully saved.")
