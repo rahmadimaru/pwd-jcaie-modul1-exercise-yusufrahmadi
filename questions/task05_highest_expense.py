@@ -28,3 +28,10 @@ expenses = [
 ]
 
 # Write your solution below
+
+for expense in expenses:
+    highest_expense = max(expenses, key=lambda x: x["amount"])
+
+print("Highest Expense")
+print(f"Category : {highest_expense['category']}")
+print(f"Amount   : Rp{highest_expense['amount']}")
