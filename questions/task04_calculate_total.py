@@ -25,3 +25,8 @@ expenses = [
 ]
 
 # Write your solution below
+
+for expense in expenses:
+    total_expense = sum(expense["amount"] for expense in expenses)
+
+print(f"Total Expense: Rp {total_expense}")
