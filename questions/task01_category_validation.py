@@ -24,3 +24,18 @@ Invalid category!
 """
 
 # Write your solution below
+
+valid_categories = [
+    "Food and Beverage",
+    "Transportation",
+    "Payment and Installation",
+    "Entertainment",
+    "Others",
+]
+
+category = input("Enter an expense category: ").strip()
+
+if category in valid_categories:
+    print("Category accepted.")
+else:
+    print("Invalid category!")
