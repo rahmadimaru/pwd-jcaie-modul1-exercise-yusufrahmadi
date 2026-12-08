@@ -24,3 +24,22 @@ expenses = [
 """
 
 # Write your solution below
+
+remaining_expenses = 5
+expenses = []
+counter = 1
+
+while remaining_expenses > 0:
+    print(f"========= Expense {counter} ==========:")
+    category = input("Enter an expense category: ").strip()
+    amount = float(input("Enter the expense amount: "))
+
+    expense = {"category": category, "amount": amount}
+
+    expenses.append(expense)
+    remaining_expenses -= 1
+    counter += 1
+
+print("Expenses recorded:")
+for expense_list in expenses:
+    print(f"Category: {expense_list['category']}, Amount: {expense_list['amount']}")
